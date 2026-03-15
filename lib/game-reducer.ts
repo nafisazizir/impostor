@@ -4,7 +4,7 @@ import {
   checkWinCondition,
   pickRandomWordPair,
 } from "./game-utils"
-import wordPairs from "@/data/word-pairs.json"
+import wordPairs from "./word-pairs"
 
 export const initialGameState: GameState = {
   phase: "setup",
